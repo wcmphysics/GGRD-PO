@@ -1,0 +1,11 @@
+Categorical features:
+# Multiple Correspondence Analysis (MCA): The standard dimensionality reduction counterpart to PCA for pure categorical data.
+# Categorical PCA (CATPCA): Uses optimal scaling to quantify categorical variables for PCA-like components.
+# Factor Analysis of Mixed Data (FAMD): Handles datasets with both numerical and categorical features.
+
+Numerical features:
+# PCA
+# PLS (Partial Least Squares)
+
+Pretrained Models:
+TablePFN
